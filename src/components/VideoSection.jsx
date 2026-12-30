@@ -1,3 +1,4 @@
+import React from 'react';
 import { Button } from 'primereact/button';
 
 // Substitua pelo ID do vídeo: em https://www.youtube.com/watch?v=ABC123, o ID é ABC123.

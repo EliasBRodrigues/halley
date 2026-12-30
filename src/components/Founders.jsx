@@ -1,3 +1,4 @@
+import React from 'react';
 const founders = [
   ['Eden Charles da Silva','Diretor do Clube'],
   ['Wanessa Camargo','Diretoria fundadora'],

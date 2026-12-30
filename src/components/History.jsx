@@ -1,3 +1,4 @@
+import React from 'react';
 const milestones = [
   {year:'1996', tag:'O começo', title:'Uma nova identidade para Cajati', text:'A Associação Paulista Sul (APS) encaminhou às igrejas locais o pedido para a escolha de nomes oficiais para os clubes, considerando o crescimento da cidade e a possibilidade de novas igrejas.'},
   {year:'1996', tag:'A escolha do nome', title:'A inspiração no Cometa Halley', text:'Entre as sugestões estavam Ápice, Altos do Vale e Halley. Em reunião administrativa, a diretoria consultou o livro ATLAS para conhecer o cometa, seu simbolismo, trajetória e impacto histórico.'},

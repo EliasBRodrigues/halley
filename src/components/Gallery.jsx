@@ -1,3 +1,4 @@
+import React from 'react';
 const photos = [
   {src:'/images/galeria/geracao-atual.jpg', alt:'Desbravadores do Clube Halley reunidos em atividade', label:'Geração atual', cls:'large'},
   {src:'/images/galeria/investidura.jpg', alt:'Grupo reunido em cerimônia na igreja', label:'Momentos especiais', cls:''},
